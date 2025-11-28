@@ -1,0 +1,16 @@
+{
+  "name": "dataaccessservice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ioredis": "^5.8.2",
+    "pg": "^8.16.3"
+  }
+}
